@@ -1,7 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T11:17:29.678Z",
+  "generatedAt": "2026-12-26T12:26:28.032Z",
   "extensions": [
+    {
+      "id": "axon.air-icons",
+      "name": "Air Icons",
+      "publisher": "Franz Gollhammer",
+      "version": "0.5.0",
+      "description": "Air-inspired file and folder icons with Air, Air Material, and combined Air + Material icon theme families in dark and light variants.",
+      "kind": "icon-theme",
+      "source": "marketplace",
+      "repositoryUrl": "https://github.com/franzgollhammer/air-icons-zed",
+      "homepageUrl": "https://github.com/franzgollhammer/air-icons-zed",
+      "packageUrl": "https://raw.githubusercontent.com/axon-editor/extensions/main/dist/axon.air-icons-0.5.0.zip",
+      "installMode": "download",
+      "categories": [
+        "Icons"
+      ],
+      "tags": [
+        "icons",
+        "icon-theme",
+        "air",
+        "material"
+      ],
+      "sha256": "079226f924b9dbee86d3b3fd89e15dbcb63b2fce6a7d50e37e2b8d9571967bf5",
+      "size": 1864740,
+      "readme": "# Air Icons\n\nAir-inspired file and folder icons for Axon, with three icon theme families:\n\n- **Air Icons** — minimal Air-style icons in dark and light variants\n- **Air Material Icons** — expansive Material Icon Theme coverage in dark and light variants\n- **Air + Material Icons** — Air icons with Material filling uncovered file types and folders, in dark and light variants\n\n## Install\n\n1. Open the Extensions view in Axon.\n2. Switch to the **Downloads** tab.\n3. Find **Air Icons** and press **Install**.\n4. Open Settings and pick one of the Air icon themes under Appearance > File icons.\n\n## Source\n\nAdapted from [franzgollhammer/air-icons-zed](https://github.com/franzgollhammer/air-icons-zed) at commit `5f102a1c12e4092515f580254bdcaf45c0642e5e`.\nLicensed under Apache 2.0; bundled icon sets retain their upstream licenses. See [LICENSE](https://raw.githubusercontent.com/axon-editor/extensions/main/extensions/axon.air-icons/LICENSE), [NOTICE](https://raw.githubusercontent.com/axon-editor/extensions/main/extensions/axon.air-icons/NOTICE), and [icons/air-material/LICENSE.md](https://raw.githubusercontent.com/axon-editor/extensions/main/extensions/axon.air-icons/icons/air-material/LICENSE.md).\nPublished in the [axon-editor/extensions](https://github.com/axon-editor/extensions/tree/main/extensions) marketplace in the\n[axon.air-icons](https://github.com/axon-editor/extensions/tree/main/extensions/axon.air-icons) folder.\n"
+    },
     {
       "id": "axon.air-theme",
       "name": "Air Theme",

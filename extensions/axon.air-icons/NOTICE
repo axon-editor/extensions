@@ -1,0 +1,22 @@
+Air Icons for Zed
+Copyright 2026 Franz Gollhammer
+
+This extension bundles two icon sets:
+
+1. Air Icons (icon_themes/air-icons.json, icons/air/dark/, icons/air/light/)
+   Derived from JetBrains intellij-community
+   (https://github.com/JetBrains/intellij-community), licensed under the
+   Apache License, Version 2.0.
+   Source path within intellij-community:
+     platform/icons/src/expui/fileTypes/
+
+2. Air Material Icons (icon_themes/air-material-icons.json,
+   icons/air-material/dark/, icons/air-material/light/)
+   Full icon set from Material Icon Theme
+   (https://github.com/material-extensions/vscode-material-icon-theme) v5.35.0,
+   Copyright (c) 2025 Material Extensions, licensed under the MIT License.
+   See icons/air-material/LICENSE.md for full MIT text.
+
+The "Air + Material" theme (icon_themes/air-material-combined-icons.json) adds
+no new icons: it reuses the two sets above, preferring Air and falling back to
+Material. The same upstream attributions and licenses apply.

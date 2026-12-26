@@ -1,0 +1,34 @@
+{
+  "$schema": "https://axoneditor.com/schemas/extension/v0.1.0.json",
+  "id": "axon.air-icons",
+  "name": "Air Icons",
+  "publisher": "Franz Gollhammer",
+  "version": "0.5.0",
+  "description": "Air-inspired file and folder icons with Air, Air Material, and combined Air + Material icon theme families in dark and light variants.",
+  "kind": "icon-theme",
+  "author": "Franz Gollhammer",
+  "repository": "https://github.com/franzgollhammer/air-icons-zed",
+  "homepage": "https://github.com/franzgollhammer/air-icons-zed",
+  "categories": ["Icons"],
+  "tags": ["icons", "icon-theme", "air", "material"],
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "air-icons",
+        "label": "Air Icons",
+        "path": "icon_themes/air-icons.json"
+      },
+      {
+        "id": "air-material-icons",
+        "label": "Air Material Icons",
+        "path": "icon_themes/air-material-icons.json"
+      },
+      {
+        "id": "air-material-combined-icons",
+        "label": "Air + Material Icons",
+        "path": "icon_themes/air-material-combined-icons.json"
+      }
+    ]
+  }
+}
