@@ -2,6 +2,8 @@
 
 A modern file and folder icon theme for Axon with 345 SVG icons, 207 file-extension mappings, 72 filename mappings, and 234 folder mappings.
 
+![Modern Icons in Axon](screenshots/axon-modern-icons.png)
+
 ## Install
 
 1. Open the Extensions view in Axon.
