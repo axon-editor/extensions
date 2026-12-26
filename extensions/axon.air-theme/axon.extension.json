@@ -1,0 +1,24 @@
+{
+  "$schema": "https://axoneditor.com/schemas/extension/v0.1.0.json",
+  "id": "axon.air-theme",
+  "name": "Air Theme",
+  "publisher": "Franz Gollhammer",
+  "version": "1.0.0",
+  "description": "Zed port of JetBrains Air with calm dark and light variants, including italic variants.",
+  "kind": "theme",
+  "author": "Franz Gollhammer",
+  "repository": "https://github.com/franzgollhammer/air-theme-zed",
+  "homepage": "https://github.com/franzgollhammer/air-theme-zed",
+  "categories": ["Themes"],
+  "tags": ["theme", "dark", "light", "air", "jetbrains"],
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "themes": [
+      {
+        "id": "air",
+        "label": "Air Theme",
+        "path": "themes/air.json"
+      }
+    ]
+  }
+}

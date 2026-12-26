@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T10:23:59.575Z",
+  "generatedAt": "2026-12-26T10:32:38.135Z",
   "extensions": [
+    {
+      "id": "axon.air-theme",
+      "name": "Air Theme",
+      "publisher": "Franz Gollhammer",
+      "version": "1.0.0",
+      "description": "Zed port of JetBrains Air with calm dark and light variants, including italic variants.",
+      "kind": "theme",
+      "source": "marketplace",
+      "repositoryUrl": "https://github.com/franzgollhammer/air-theme-zed",
+      "homepageUrl": "https://github.com/franzgollhammer/air-theme-zed",
+      "packageUrl": "https://raw.githubusercontent.com/axon-editor/extensions/main/dist/axon.air-theme-1.0.0.zip",
+      "installMode": "download",
+      "categories": [
+        "Themes"
+      ],
+      "tags": [
+        "theme",
+        "dark",
+        "light",
+        "air",
+        "jetbrains"
+      ],
+      "sha256": "445c1a9054b95300811ed420f4137b91bad65402b77791c5d4ac64e4156cca92",
+      "size": 5353,
+      "readme": "# Air Theme\n\nZed port of [JetBrains Air](https://github.com/franzgollhammer/air-theme-vscode), a calm theme family with lavender keywords, pink strings, amber numbers, and green types.\n\n## Variants\n\n- **Air Dark** — Dark theme\n- **Air Dark Italic** — Dark with italic parameters and strings and bold functions\n- **Air Light** — Light theme\n- **Air Light Italic** — Light with italic parameters and strings and bold functions\n\n## Install\n\n1. Open the Extensions view in Axon.\n2. Switch to the **Downloads** tab.\n3. Find **Air Theme** and press **Install**.\n4. Open Settings and pick one of the Air variants under Appearance > Theme.\n\n## Source\n\nAdapted from [franzgollhammer/air-theme-zed](https://github.com/franzgollhammer/air-theme-zed) at commit `db349b5ae1da8d31c167a4c06816a6995c45931a`.\nLicensed under the MIT License; see [LICENSE](https://raw.githubusercontent.com/axon-editor/extensions/main/extensions/axon.air-theme/LICENSE).\nPublished in the [axon-editor/extensions](https://github.com/axon-editor/extensions/tree/main/extensions) marketplace in the\n[axon.air-theme](https://github.com/axon-editor/extensions/tree/main/extensions/axon.air-theme) folder.\n"
+    },
     {
       "id": "axon.breakout",
       "name": "Breakout",
