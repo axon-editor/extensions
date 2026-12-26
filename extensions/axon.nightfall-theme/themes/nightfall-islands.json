@@ -1,0 +1,292 @@
+{
+  "$schema": "https://axoneditor.com/schemas/theme/v0.1.0.json",
+  "id": "nightfall-islands",
+  "name": "Nightfall Islands",
+  "appearance": "dark",
+  "ui": {
+    "background": "#1c1e26",
+    "status_bar.background": "#232530",
+    "title_bar.background": "#232530",
+    "toolbar.background": "#232530",
+    "sidebar.background": "#232530",
+    "sidebar.hover_background": "#2e3040",
+    "sidebar.border": "#313242",
+    "tab.active_background": "#2e3040",
+    "panel.background": "#232530",
+    "panel.border": "#313242",
+    "panel.overlay_hover": "#2e3040",
+    "editor.foreground": "#B6C4F2",
+    "editor.background": "#1c1e26",
+    "editor.gutter.background": "#1c1e26",
+    "terminal.background": "#1c1e26",
+    "terminal.foreground": "#c8d3f5",
+    "syntax.comment": "#5C6E80",
+    "syntax.keyword": "#b877db",
+    "syntax.string": "#64d1a9",
+    "syntax.number": "#ff9668",
+    "syntax.type": "#DBBE7F",
+    "syntax.function": "#fab795",
+    "syntax.method": "#fab795",
+    "syntax.class": "#DBBE7F",
+    "syntax.interface": "#DBBE7F",
+    "syntax.variable": "#d5d8da",
+    "syntax.parameter": "#f3c1ff",
+    "syntax.property": "#34d3fb",
+    "syntax.constant": "#e95678",
+    "syntax.operator": "#baacff",
+    "syntax.bracket": "#b4c2f0",
+    "syntax.import": "#b877db",
+    "syntax.tag": "#ff757f",
+    "syntax.attribute": "#ffbd76"
+  },
+  "monaco": {
+    "editor.lineHighlightBackground": "#20222C",
+    "editor.selectionBackground": "#333650CC",
+    "editor.inactiveSelectionBackground": "#33365066",
+    "editor.findMatchBackground": "#6c6f9380",
+    "editor.findMatchHighlightBackground": "#6c6f9340",
+    "editorLineNumber.foreground": "#505868",
+    "editorLineNumber.activeForeground": "#B5BCC9",
+    "editorCursor.foreground": "#FAB795",
+    "editorIndentGuide.background1": "#3d3f52",
+    "editorIndentGuide.activeBackground1": "#414458",
+    "editorBracketMatch.background": "#6c6f9340",
+    "editorBracketMatch.border": "#7fdaff",
+    "scrollbarSlider.background": "#6c6f9333",
+    "scrollbarSlider.hoverBackground": "#6c6f9355",
+    "scrollbarSlider.activeBackground": "#6c6f9380",
+    "editorWidget.background": "#232530",
+    "editorWidget.border": "#313242",
+    "editorSuggestWidget.background": "#232530",
+    "editorSuggestWidget.border": "#313242",
+    "editorSuggestWidget.selectedBackground": "#2e3040",
+    "editorSuggestWidget.highlightForeground": "#34d3fb",
+    "focusBorder": "#7fdaff"
+  },
+  "terminal": {
+    "terminal.selectionBackground": "#333650b3",
+    "terminalCursor.foreground": "#FAB795",
+    "terminal.ansi.black": "#1c1e26",
+    "terminal.ansi.bright_black": "#5C6E80",
+    "terminal.ansi.red": "#ff5370",
+    "terminal.ansi.bright_red": "#ff6e8a",
+    "terminal.ansi.green": "#64d1a9",
+    "terminal.ansi.bright_green": "#8de3c4",
+    "terminal.ansi.yellow": "#DBBE7F",
+    "terminal.ansi.bright_yellow": "#f0d8a4",
+    "terminal.ansi.blue": "#70b0ff",
+    "terminal.ansi.bright_blue": "#9cc8ff",
+    "terminal.ansi.magenta": "#baacff",
+    "terminal.ansi.bright_magenta": "#d3c9ff",
+    "terminal.ansi.cyan": "#7fdaff",
+    "terminal.ansi.bright_cyan": "#a6e8ff",
+    "terminal.ansi.white": "#c8d3f5",
+    "terminal.ansi.bright_white": "#e4ecff"
+  },
+  "syntax": {
+    "attribute": {
+      "color": "#ffbd76",
+      "fontStyle": "italic"
+    },
+    "boolean": {
+      "color": "#e95678",
+      "fontStyle": "italic"
+    },
+    "comment": {
+      "color": "#5C6E80"
+    },
+    "comment.doc": {
+      "color": "#5C6E80"
+    },
+    "constant": {
+      "color": "#e95678"
+    },
+    "constant.builtin": {
+      "color": "#e95678"
+    },
+    "constructor": {
+      "color": "#DBBE7F"
+    },
+    "diff.minus": {
+      "color": "#ff5370"
+    },
+    "diff.plus": {
+      "color": "#64d1a9"
+    },
+    "embedded": {
+      "color": "#B6C4F2"
+    },
+    "emphasis": {
+      "color": "#B6C4F2",
+      "fontStyle": "italic"
+    },
+    "emphasis.strong": {
+      "color": "#B6C4F2",
+      "fontStyle": "bold"
+    },
+    "enum": {
+      "color": "#DBBE7F"
+    },
+    "function": {
+      "color": "#fab795"
+    },
+    "function.builtin": {
+      "color": "#fab795"
+    },
+    "function.definition": {
+      "color": "#fab795"
+    },
+    "function.method": {
+      "color": "#fab795"
+    },
+    "function.special": {
+      "color": "#fab795"
+    },
+    "hint": {
+      "color": "#34d3fb",
+      "fontStyle": "bold"
+    },
+    "import": {
+      "color": "#b877db",
+      "fontStyle": "italic"
+    },
+    "keyword": {
+      "color": "#b877db",
+      "fontStyle": "italic"
+    },
+    "keyword.control": {
+      "color": "#b877db",
+      "fontStyle": "italic"
+    },
+    "keyword.operator": {
+      "color": "#baacff"
+    },
+    "label": {
+      "color": "#7fdaff"
+    },
+    "link_text": {
+      "color": "#7fdaff"
+    },
+    "link_uri": {
+      "color": "#34d3fb"
+    },
+    "module": {
+      "color": "#DBBE7F"
+    },
+    "namespace": {
+      "color": "#DBBE7F"
+    },
+    "number": {
+      "color": "#ff9668"
+    },
+    "operator": {
+      "color": "#baacff"
+    },
+    "predictive": {
+      "color": "#5C6E80"
+    },
+    "preproc": {
+      "color": "#b877db",
+      "fontStyle": "italic"
+    },
+    "primary": {
+      "color": "#B6C4F2"
+    },
+    "property": {
+      "color": "#34d3fb"
+    },
+    "punctuation": {
+      "color": "#b4c2f0"
+    },
+    "punctuation.bracket": {
+      "color": "#7fdaff"
+    },
+    "punctuation.delimiter": {
+      "color": "#b4c2f0"
+    },
+    "punctuation.list_marker": {
+      "color": "#ff757f"
+    },
+    "punctuation.markup": {
+      "color": "#b4c2f0"
+    },
+    "punctuation.special": {
+      "color": "#baacff"
+    },
+    "selector": {
+      "color": "#ff757f"
+    },
+    "selector.pseudo": {
+      "color": "#ffbd76"
+    },
+    "string": {
+      "color": "#64d1a9"
+    },
+    "string.escape": {
+      "color": "#7fdaff",
+      "fontStyle": "bold"
+    },
+    "string.regex": {
+      "color": "#64d1a9"
+    },
+    "string.special": {
+      "color": "#7fdaff"
+    },
+    "string.special.symbol": {
+      "color": "#ffd88c"
+    },
+    "tag": {
+      "color": "#ff757f"
+    },
+    "text": {
+      "color": "#B6C4F2"
+    },
+    "text.literal": {
+      "color": "#64d1a9"
+    },
+    "title": {
+      "color": "#fab795",
+      "fontStyle": "bold"
+    },
+    "type": {
+      "color": "#DBBE7F"
+    },
+    "type.builtin": {
+      "color": "#DBBE7F"
+    },
+    "type.class": {
+      "color": "#DBBE7F"
+    },
+    "type.enum": {
+      "color": "#DBBE7F"
+    },
+    "type.interface": {
+      "color": "#DBBE7F"
+    },
+    "type.struct": {
+      "color": "#DBBE7F"
+    },
+    "variable": {
+      "color": "#d5d8da"
+    },
+    "variable.builtin": {
+      "color": "#ffd88c"
+    },
+    "variable.member": {
+      "color": "#34d3fb"
+    },
+    "variable.mutable": {
+      "color": "#d5d8da"
+    },
+    "variable.parameter": {
+      "color": "#f3c1ff"
+    },
+    "variable.special": {
+      "color": "#34d3fb",
+      "fontStyle": "italic"
+    },
+    "variant": {
+      "color": "#e95678"
+    }
+  }
+}

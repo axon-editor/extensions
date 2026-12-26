@@ -1,0 +1,29 @@
+{
+  "$schema": "https://axoneditor.com/schemas/extension/v0.1.0.json",
+  "id": "axon.nightfall-theme",
+  "name": "Nightfall Theme",
+  "publisher": "Brandon Coetzee",
+  "version": "2.1.0",
+  "description": "A dark, clean Nightfall theme with matching Nightfall and Nightfall Islands variants.",
+  "kind": "theme",
+  "author": "Brandon Coetzee",
+  "repository": "https://github.com/coeiico/jetbrains-nightfall-theme",
+  "homepage": "https://github.com/coeiico/jetbrains-nightfall-theme",
+  "categories": ["Themes"],
+  "tags": ["theme", "dark", "nightfall", "jetbrains"],
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "themes": [
+      {
+        "id": "nightfall",
+        "label": "Nightfall",
+        "path": "themes/nightfall.json"
+      },
+      {
+        "id": "nightfall-islands",
+        "label": "Nightfall Islands",
+        "path": "themes/nightfall-islands.json"
+      }
+    ]
+  }
+}

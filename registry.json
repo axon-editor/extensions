@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T11:12:33.585Z",
+  "generatedAt": "2026-12-26T11:17:29.678Z",
   "extensions": [
     {
       "id": "axon.air-theme",
@@ -99,6 +99,31 @@
       "sha256": "42b1d0ca25f4af6121472ac2ba7473666754ade201843bf7a8518afd373689d4",
       "size": 1121788,
       "readme": "# Modern Icons\n\nA modern file and folder icon theme for Axon with 345 SVG icons, 207 file-extension mappings, 72 filename mappings, and 234 folder mappings.\n\n## Install\n\n1. Open the Extensions view in Axon.\n2. Switch to the **Downloads** tab.\n3. Find **Modern Icons** and press **Install**.\n4. Open Settings and pick **Modern Icons** under Appearance > File icons.\n\n## Source\n\nExtracted from the MIT-licensed JetBrains Modern Icon Theme plugin version 1.1.0 by Modern Icon Theme Contributors.\nThe original VS Code-compatible `icon-theme.json` is normalized into Axon's resolved icon theme shape by the extension host.\nLicensed under the MIT License; see [LICENSE](https://raw.githubusercontent.com/axon-editor/extensions/main/extensions/axon.modern-icons/LICENSE).\nPublished in the [axon-editor/extensions](https://github.com/axon-editor/extensions/tree/main/extensions) marketplace in the\n[axon.modern-icons](https://github.com/axon-editor/extensions/tree/main/extensions/axon.modern-icons) folder.\n"
+    },
+    {
+      "id": "axon.nightfall-theme",
+      "name": "Nightfall Theme",
+      "publisher": "Brandon Coetzee",
+      "version": "2.1.0",
+      "description": "A dark, clean Nightfall theme with matching Nightfall and Nightfall Islands variants.",
+      "kind": "theme",
+      "source": "marketplace",
+      "repositoryUrl": "https://github.com/coeiico/jetbrains-nightfall-theme",
+      "homepageUrl": "https://github.com/coeiico/jetbrains-nightfall-theme",
+      "packageUrl": "https://raw.githubusercontent.com/axon-editor/extensions/main/dist/axon.nightfall-theme-2.1.0.zip",
+      "installMode": "download",
+      "categories": [
+        "Themes"
+      ],
+      "tags": [
+        "theme",
+        "dark",
+        "nightfall",
+        "jetbrains"
+      ],
+      "sha256": "5a2bf0f48c3d2dc16a0b2caa52c8d2a804a61bfbb319938497ab928c67059785",
+      "size": 4882,
+      "readme": "# Nightfall Theme\n\nA dark, clean Nightfall theme for Axon, adapted from the Nightfall JetBrains theme family.\n\n## Variants\n\n- **Nightfall** — Deep blue-charcoal dark theme.\n- **Nightfall Islands** — Lighter panel islands over the same Nightfall editor palette.\n\n## Install\n\n1. Open the Extensions view in Axon.\n2. Switch to the **Downloads** tab.\n3. Find **Nightfall Theme** and press **Install**.\n4. Open Settings and pick **Nightfall** or **Nightfall Islands** under Appearance > Theme.\n\n## Source\n\nAdapted from Nightfall Theme 2.1.0 by Brandon Coetzee:\n[coeiico/jetbrains-nightfall-theme](https://github.com/coeiico/jetbrains-nightfall-theme).\nLicensed under the MIT License; see [LICENSE](https://raw.githubusercontent.com/axon-editor/extensions/main/extensions/axon.nightfall-theme/LICENSE).\nPublished in the [axon-editor/extensions](https://github.com/axon-editor/extensions/tree/main/extensions) marketplace in the\n[axon.nightfall-theme](https://github.com/axon-editor/extensions/tree/main/extensions/axon.nightfall-theme) folder.\n"
     },
     {
       "id": "axon.snake",
