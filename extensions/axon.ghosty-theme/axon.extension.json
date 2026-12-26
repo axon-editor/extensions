@@ -1,0 +1,24 @@
+{
+  "$schema": "https://axoneditor.com/schemas/extension/v0.1.0.json",
+  "id": "axon.ghosty-theme",
+  "name": "Ghosty",
+  "publisher": "Axon",
+  "version": "1.0.0",
+  "description": "A dark Axon color theme with charcoal surfaces, spectral mint and cyan accents, muted lavender keywords, sage strings, and warm ash gold constants.",
+  "kind": "theme",
+  "author": "Axon Editor Group",
+  "repository": "https://github.com/axon-editor/extensions",
+  "homepage": "https://github.com/axon-editor/extensions",
+  "categories": ["Themes"],
+  "tags": ["theme", "dark", "ghosty"],
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "themes": [
+      {
+        "id": "ghosty",
+        "label": "Ghosty",
+        "path": "themes/ghosty.json"
+      }
+    ]
+  }
+}
