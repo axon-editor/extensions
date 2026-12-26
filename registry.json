@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T10:32:38.135Z",
+  "generatedAt": "2026-12-26T11:12:33.585Z",
   "extensions": [
     {
       "id": "axon.air-theme",
@@ -75,6 +75,30 @@
       "sha256": "2cdfcb04d171be379b1ef953e5e488e4171b0ade31df1890d2cf3a5c5e06967a",
       "size": 2555,
       "readme": "# Ghosty\n\nA dark Axon color theme with charcoal surfaces, spectral mint and cyan accents, muted lavender keywords, sage strings, and warm ash gold constants.\n\n## Install\n\n1. Open the Extensions view in Axon.\n2. Switch to the **Downloads** tab.\n3. Find **Ghosty** and press **Install**.\n4. Open Settings and pick **Ghosty** under Appearance > Theme.\n\n## Palette\n\n- Charcoal surfaces with cool mint-tinted borders and selection states.\n- Spectral mint functions and cyan types and properties.\n- Muted lavender keywords and imports.\n- Sage strings and warm ash gold constants.\n- Matching Monaco editor and terminal ANSI palettes.\n\n## Source\n\nPart of the [axon-editor/extensions](https://github.com/axon-editor/extensions/tree/main/extensions) marketplace, in the\n[axon.ghosty-theme](https://github.com/axon-editor/extensions/tree/main/extensions/axon.ghosty-theme) folder.\nPublished by the Axon Editor Group.\n"
+    },
+    {
+      "id": "axon.modern-icons",
+      "name": "Modern Icons",
+      "publisher": "Modern Icons",
+      "version": "1.1.0",
+      "description": "Modern file and folder icon theme with 345 icons and broad language, filename, and folder coverage.",
+      "kind": "icon-theme",
+      "source": "marketplace",
+      "repositoryUrl": "https://github.com/modernicons",
+      "homepageUrl": "https://github.com/modernicons",
+      "packageUrl": "https://raw.githubusercontent.com/axon-editor/extensions/main/dist/axon.modern-icons-1.1.0.zip",
+      "installMode": "download",
+      "categories": [
+        "Icons"
+      ],
+      "tags": [
+        "icons",
+        "icon-theme",
+        "modern"
+      ],
+      "sha256": "42b1d0ca25f4af6121472ac2ba7473666754ade201843bf7a8518afd373689d4",
+      "size": 1121788,
+      "readme": "# Modern Icons\n\nA modern file and folder icon theme for Axon with 345 SVG icons, 207 file-extension mappings, 72 filename mappings, and 234 folder mappings.\n\n## Install\n\n1. Open the Extensions view in Axon.\n2. Switch to the **Downloads** tab.\n3. Find **Modern Icons** and press **Install**.\n4. Open Settings and pick **Modern Icons** under Appearance > File icons.\n\n## Source\n\nExtracted from the MIT-licensed JetBrains Modern Icon Theme plugin version 1.1.0 by Modern Icon Theme Contributors.\nThe original VS Code-compatible `icon-theme.json` is normalized into Axon's resolved icon theme shape by the extension host.\nLicensed under the MIT License; see [LICENSE](https://raw.githubusercontent.com/axon-editor/extensions/main/extensions/axon.modern-icons/LICENSE).\nPublished in the [axon-editor/extensions](https://github.com/axon-editor/extensions/tree/main/extensions) marketplace in the\n[axon.modern-icons](https://github.com/axon-editor/extensions/tree/main/extensions/axon.modern-icons) folder.\n"
     },
     {
       "id": "axon.snake",

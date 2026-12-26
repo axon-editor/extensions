@@ -1,0 +1,24 @@
+{
+  "$schema": "https://axoneditor.com/schemas/extension/v0.1.0.json",
+  "id": "axon.modern-icons",
+  "name": "Modern Icons",
+  "publisher": "Modern Icons",
+  "version": "1.1.0",
+  "description": "Modern file and folder icon theme with 345 icons and broad language, filename, and folder coverage.",
+  "kind": "icon-theme",
+  "author": "Modern Icon Theme Contributors",
+  "repository": "https://github.com/modernicons",
+  "homepage": "https://github.com/modernicons",
+  "categories": ["Icons"],
+  "tags": ["icons", "icon-theme", "modern"],
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "modern-icons",
+        "label": "Modern Icons",
+        "path": "icons/icon-theme.json"
+      }
+    ]
+  }
+}
