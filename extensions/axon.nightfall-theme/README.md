@@ -7,6 +7,21 @@ A dark, clean Nightfall theme for Axon, adapted from the Nightfall JetBrains the
 - **Nightfall** — Deep blue-charcoal dark theme.
 - **Nightfall Islands** — Lighter panel islands over the same Nightfall editor palette.
 
+| Nightfall | Nightfall Islands |
+| :--: | :--: |
+| ![Nightfall in Axon](screenshots/axon-nightfall.png) | ![Nightfall Islands in Axon](screenshots/axon-nightfall-islands.png) |
+
+## Screenshots
+
+Upstream previews from the Nightfall JetBrains theme:
+
+| | |
+| :--: | :--: |
+| ![Nightfall preview](screenshots/preview_1_r.png) | ![Nightfall preview 2](screenshots/preview_2_r.png) |
+| ![Nightfall syntax preview 1](screenshots/preview_syntax_1_r.png) | ![Nightfall syntax preview 3](screenshots/preview_syntax_3_r.png) |
+
+![Nightfall syntax preview 4](screenshots/preview_syntax_4_r.png)
+
 ## Install
 
 1. Open the Extensions view in Axon.

@@ -2,6 +2,8 @@
 
 A dark Axon color theme with charcoal surfaces, spectral mint and cyan accents, muted lavender keywords, sage strings, and warm ash gold constants.
 
+![Ghosty in Axon](screenshots/axon-ghosty.png)
+
 ## Install
 
 1. Open the Extensions view in Axon.

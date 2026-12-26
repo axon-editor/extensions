@@ -6,6 +6,8 @@ Air-inspired file and folder icons for Axon, with three icon theme families:
 - **Air Material Icons** — expansive Material Icon Theme coverage in dark and light variants
 - **Air + Material Icons** — Air icons with Material filling uncovered file types and folders, in dark and light variants
 
+![Air Icons preview](screenshots/preview-air-icons.png)
+
 ## Install
 
 1. Open the Extensions view in Axon.

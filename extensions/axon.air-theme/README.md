@@ -2,12 +2,30 @@
 
 Zed port of [JetBrains Air](https://github.com/franzgollhammer/air-theme-vscode), a calm theme family with lavender keywords, pink strings, amber numbers, and green types.
 
+![Air Dark in Axon](screenshots/axon-air-dark.png)
+
 ## Variants
 
 - **Air Dark** — Dark theme
 - **Air Dark Italic** — Dark with italic parameters and strings and bold functions
 - **Air Light** — Light theme
 - **Air Light Italic** — Light with italic parameters and strings and bold functions
+
+### Air Dark
+
+![Air Dark](screenshots/preview-dark.png)
+
+### Air Dark Italic
+
+![Air Dark Italic](screenshots/preview-air-theme-dark-italic.png)
+
+### Air Light
+
+![Air Light](screenshots/preview-light.png)
+
+### Air Light Italic
+
+![Air Light Italic](screenshots/preview-air-theme-light-italic.png)
 
 ## Install
 
